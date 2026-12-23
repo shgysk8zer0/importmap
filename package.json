@@ -75,7 +75,7 @@
     "eslint": "^10.17.0"
   },
   "dependencies": {
-    "@shgysk8zer0/npm-utils": "^1.2.0",
+    "@shgysk8zer0/npm-utils": "^1.2.2",
     "@shgysk8zer0/polyfills": "^0.8.7",
     "commander": "^15.1.0"
   },
