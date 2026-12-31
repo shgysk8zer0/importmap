@@ -76,7 +76,7 @@
   },
   "dependencies": {
     "@shgysk8zer0/npm-utils": "^1.2.2",
-    "@shgysk8zer0/polyfills": "^0.8.7",
+    "@shgysk8zer0/polyfills": "^0.8.8",
     "commander": "^15.1.0"
   },
   "allowScripts": {
